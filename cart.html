@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ហាងលក់ទំនិញអនឡាញ SmartShop">
+  <meta name="theme-color" content="#af002d">
+  <title>កន្ត្រកទំនិញ | SmartShop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="cart">
+  <a class="sr-only" href="#main">រំលងទៅមាតិកាសំខាន់</a>
+  <header id="site-header"></header>
+  <noscript><p style="padding:12px;text-align:center;background:#fff8e1">សូមបើក JavaScript ដើម្បីប្រើ menu និងមើលផលិតផល។ <a href="index.html">ទំព័រដើម</a> · <a href="products.html">ផលិតផល</a> · <a href="contact.html">ទំនាក់ទំនង</a></p></noscript>
+  <main id="main">
+    <section class="hero small"><div class="container"><h1>🛒 កន្ត្រកទំនិញ</h1></div></section>
+    <section class="section"><div class="container">
+      <div id="cart-body"></div>
+      <form id="checkout-form" class="card form-grid" style="margin-top:24px" hidden>
+        <h2>📦 ព័ត៌មានដឹកជញ្ជូន</h2>
+        <div class="field"><label for="c-name">ឈ្មោះ</label><input id="c-name" name="name" required maxlength="80" autocomplete="name"></div>
+        <div class="field"><label for="c-phone">លេខទូរស័ព្ទ</label><input id="c-phone" name="phone" type="tel" required maxlength="30" autocomplete="tel"></div>
+        <div class="field"><label for="c-addr">អាសយដ្ឋាន</label><textarea id="c-addr" name="address" rows="3" required maxlength="300"></textarea></div>
+        <button class="btn primary" type="submit">✔ បញ្ជាក់ការបញ្ជាទិញ</button>
+      </form>
+      <p class="form-status" id="checkout-status" role="status" aria-live="polite"></p>
+    </div></section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="data/store-data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

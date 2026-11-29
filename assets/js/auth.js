@@ -103,7 +103,8 @@ function beginDemoSession(username) {
     JSON.stringify({ username, signedInAt: Date.now() })
   );
   homeLink.hidden = false;
-  setStatus("បានចូលគណនីដោយជោគជ័យ។ អ្នកអាចបន្តទៅទំព័រដើមបាន។", "success");
+  setStatus("បានចូលគណនីដោយជោគជ័យ។ កំពុងបញ្ជូនទៅទំព័រដើម…", "success");
+  setTimeout(function () { window.location.href = "index.html"; }, 900);
 }
 
 switchLink.addEventListener("click", (event) => {

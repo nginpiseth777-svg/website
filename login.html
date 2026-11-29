@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ហាងលក់ទំនិញអនឡាញ SmartShop">
+  <meta name="theme-color" content="#af002d">
+  <title>ចូលគណនី | SmartShop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="login">
+  <a class="sr-only" href="#main">រំលងទៅមាតិកាសំខាន់</a>
+  <header id="site-header"></header>
+  <noscript><p style="padding:12px;text-align:center;background:#fff8e1">សូមបើក JavaScript ដើម្បីប្រើ menu និងមើលផលិតផល។ <a href="index.html">ទំព័រដើម</a> · <a href="products.html">ផលិតផល</a> · <a href="contact.html">ទំនាក់ទំនង</a></p></noscript>
+  <main id="main">
+    <div class="auth-wrap">
+      <section class="auth-card" aria-labelledby="login-title">
+        <p class="auth-eyebrow" id="auth-eyebrow">សូមស្វាគមន៍មកវិញ</p>
+        <h1 id="login-title">ចូលគណនីរបស់អ្នក</h1>
+        <p class="auth-intro" id="auth-intro">បញ្ចូលព័ត៌មានរបស់អ្នក ដើម្បីបន្តការទិញទំនិញ។</p>
+        <form id="auth-form" class="form-grid">
+          <div class="field"><label for="username">ឈ្មោះអ្នកប្រើប្រាស់</label><input id="username" name="username" type="text" minlength="3" maxlength="40" autocomplete="username" placeholder="បញ្ចូលឈ្មោះរបស់អ្នក" required></div>
+          <div class="field"><label for="password">ពាក្យសម្ងាត់</label><input id="password" name="password" type="password" autocomplete="current-password" placeholder="បញ្ចូលពាក្យសម្ងាត់" required></div>
+          <div class="field" id="confirm-field" hidden><label for="confirm-password">បញ្ជាក់ពាក្យសម្ងាត់</label><input id="confirm-password" name="confirm-password" type="password" autocomplete="new-password" placeholder="បញ្ចូលពាក្យសម្ងាត់ម្ដងទៀត"></div>
+          <button class="btn primary" id="auth-submit" type="submit"><span id="auth-submit-label">ចូលគណនី</span> →</button>
+        </form>
+        <p class="auth-status" id="auth-status" role="status" aria-live="polite"></p>
+        <a class="btn ghost" id="auth-home" href="index.html" hidden>បន្តទៅទំព័រដើម →</a>
+        <p class="auth-switch"><span id="auth-switch-prompt">មិនទាន់មានគណនី?</span> <a id="auth-switch" href="#register">ចុះឈ្មោះឥឡូវនេះ</a></p>
+        <p class="auth-switch"><a href="index.html">← ត្រឡប់ទៅទំព័រដើម</a></p>
+        <p class="auth-note">គំរូសាកល្បងក្នុង browser ប៉ុណ្ណោះ។ សូមកុំប្រើពាក្យសម្ងាត់ពិត។</p>
+      </section>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="data/store-data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/auth.js"></script>
+</body>
+</html>

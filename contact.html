@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ហាងលក់ទំនិញអនឡាញ SmartShop">
+  <meta name="theme-color" content="#af002d">
+  <title>ទំនាក់ទំនង | SmartShop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="contact">
+  <a class="sr-only" href="#main">រំលងទៅមាតិកាសំខាន់</a>
+  <header id="site-header"></header>
+  <noscript><p style="padding:12px;text-align:center;background:#fff8e1">សូមបើក JavaScript ដើម្បីប្រើ menu និងមើលផលិតផល។ <a href="index.html">ទំព័រដើម</a> · <a href="products.html">ផលិតផល</a> · <a href="contact.html">ទំនាក់ទំនង</a></p></noscript>
+  <main id="main">
+    <section class="hero small"><div class="container"><h1>📞 ទំនាក់ទំនង</h1><p>យើងរីករាយក្នុងការឆ្លើយតបសំណួររបស់អ្នក</p></div></section>
+    <section class="section"><div class="container two-col">
+      <div class="card">
+        <h2>ព័ត៌មានទំនាក់ទំនង</h2>
+        <ul class="info-list">
+          <li>📍 <span><b>អាសយដ្ឋាន៖</b> សៀមរាប, កម្ពុជា</span></li>
+          <li>📞 <span><b>ទូរស័ព្ទ៖</b> <a href="tel:+855963124249">+855 96 312 42 49</a></span></li>
+          <li>✉️ <span><b>អ៊ីមែល៖</b> <a href="mailto:sethlove71055@gmail.com">sethlove71055@gmail.com</a></span></li>
+          <li>🕒 <span><b>ម៉ោងបើកបរ៖</b><br>ថ្ងៃចន្ទ–សុក្រ៖ 8:00 AM – 6:00 PM<br>ថ្ងៃសៅរ៍៖ 9:00 AM – 1:00 PM<br>ថ្ងៃអាទិត្យ៖ បិទ</span></li>
+        </ul>
+      </div>
+      <form class="card form-grid" id="contact-form">
+        <h2>ផ្ញើសារមកយើង</h2>
+        <div class="field"><label for="m-name">ឈ្មោះ</label><input id="m-name" name="name" required maxlength="80" autocomplete="name"></div>
+        <div class="field"><label for="m-email">អ៊ីមែល</label><input id="m-email" name="email" type="email" required maxlength="120" autocomplete="email"></div>
+        <div class="field"><label for="m-msg">សារ</label><textarea id="m-msg" name="message" rows="5" required maxlength="1000"></textarea></div>
+        <button class="btn primary" type="submit">ផ្ញើសារ</button>
+        <p class="form-status" id="contact-status" role="status" aria-live="polite"></p>
+      </form>
+    </div></section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="data/store-data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
