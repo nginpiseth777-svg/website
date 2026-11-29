@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ElectroShop</title>
+  <style>
+    /* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Container */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Header */
+header {
+  background-color: #1e1e1e;
+  color: white;
+  padding: 20px 0;
+}
+header h1 {
+  display: inline-block;
+  margin-left: 20px;
+}
+header nav {
+  float: right;
+  margin-right: 20px;
+}
+header nav ul {
+  list-style: none;
+  display: flex;
+}
+header nav ul li {
+  margin-left: 20px;
+}
+header nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+  background-color: #f5f5f5;
+  padding: 80px 0;
+  text-align: center;
+}
+.hero h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+.hero .btn {
+  padding: 10px 25px;
+  background-color: #ff6600;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* Products Section */
+.products {
+  padding: 60px 0;
+  text-align: center;
+}
+.products h2 {
+  margin-bottom: 40px;
+}
+.product-grid {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+.product {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  width: 250px;
+  margin-bottom: 20px;
+}
+.product img {
+  width: 100%;
+  border-radius: 5px;
+}
+.product h3 {
+  margin: 15px 0 10px;
+}
+.product p {
+  color: #555;
+}
+
+/* Contact Section */
+.contact {
+  background-color: #f5f5f5;
+  padding: 50px 0;
+  text-align: center;
+}
+.contact h2 {
+  margin-bottom: 20px;
+}
+
+/* Footer */
+footer {
+  background-color: #1e1e1e;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+}
+
+  </style>
+  <link rel="stylesheet" href="styel.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <h1>ElectroShop</h1>
+      <nav>
+        <ul>
+          <li><a href="មេ.html">ទំព័រដើម</a></li>
+          <li><a href="💻 បច្ចេកវិទ្យា.html">ផលិតផល</a></li>
+          <li><a href="contact.html">ទំនាក់ទំនង</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="hero">
+    <div class="container">
+      <h2>ស្វាគមន៍មកកាន់ ElectroShop</h2>
+      <p>ទិញឥវ៉ាន់អេឡិចត្រូនិកថ្មីៗ និងគុណភាពខ្ពស់</p>
+      <a href="#products" class="btn">មើលផលិតផល</a>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="products">
+    <div class="container">
+      <h2>ផលិតផលពិសេស</h2>
+      <div class="product-grid">
+        <div class="product">
+          <img src="https://www.toprankthailand.com/wp-content/uploads/2024/06/Realme-11-Pro-5G-%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%96%E0%B8%B7%E0%B8%AD%E0%B8%96%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%AA%E0%B8%A7%E0%B8%A2-%E0%B8%9F%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B9%8C%E0%B8%8A%E0%B8%B1%E0%B9%88%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%96%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%A5%E0%B9%89%E0%B8%B3%E0%B8%AA%E0%B8%A1%E0%B8%B1%E0%B8%A2-%E0%B8%84%E0%B8%B8%E0%B9%89%E0%B8%A1%E0%B8%84%E0%B9%88%E0%B8%B2%E0%B8%97%E0%B8%B8%E0%B8%81%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%8B%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B8%B3%E0%B8%A1%E0%B8%B2%E0%B9%83%E0%B8%8A%E0%B9%89.jpg" alt="Product 1">
+          <h3>ស្មាតហ្វូន</h3>
+          <p>តម្លៃ $250</p>
+        </div>
+        <div class="product">
+          <img src="https://cdn.pixabay.com/photo/2021/10/27/04/33/camera-6745938_1280.jpg" alt="Product 2">
+          <h3>កាមេរ៉ា</h3>
+          <p>តម្លៃ $400</p>
+        </div>
+        <div class="product">
+          <img src="https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6409/6409461_sd.jpg" alt="Product 3">
+          <h3>កំព្យូទ័រ Laptop</h3>
+          <p>តម្លៃ $800</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="products" class="products">
+    <div class="container">
+      <div class="product-grid">
+        <div class="product">
+          <img src="https://th.bing.com/th/id/R.418cf0c2e6fc153128efaecc1b01278c?rik=0Ee1v6FlvS41Bw&riu=http%3a%2f%2fwww.projectorreviews.com%2fwp-content%2fuploads%2f2013%2f07%2fViewSonic-pro9000_right_hires-e1408344520220.jpg&ehk=HCFWuybN0WNr1TAlQScuroAbdMqHyPeeM%2fEXjSlcemY%3d&risl=&pid=ImgRaw&r=0" alt="Product 1">
+          <h3>Projector</h3>
+          <p>តម្លៃ $250</p>
+        </div>
+        <div class="product">
+          <img src="https://m.media-amazon.com/images/I/71NTOPQ8cuL.jpg" alt="Product 2">
+          <h3>Microphone</h3>
+          <p>តម្លៃ $400</p>
+        </div>
+        <div class="product">
+          <img src="https://dlcdnwebimgs.asus.com/gain/818d26a5-2d8b-49e3-8381-86fb5945d8cd/" alt="Product 3">
+          <h3>Webcam</h3>
+          <p>តម្លៃ $80</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="products" class="products">
+    <div class="container">
+      <div class="product-grid">
+        <div class="product">
+          <img src="https://www.nvidia.com/content/dam/en-zz/Solutions/geforce/ada/graphics-cards/geforce-ada-4090-web-og-1200x630@2x.jpg" alt="Product 1">
+          <h3>Graphics card</h3>
+          <p>តម្លៃ $250</p>
+        </div>
+        <div class="product">
+          <img src="https://th.bing.com/th/id/R.91fe69f7b6d807d557e9199582ad03f3?rik=CcFd9XjMZjDLjw&riu=http%3a%2f%2f1.bp.blogspot.com%2f_Svwa4PMZAQc%2fTPQKgDqWxyI%2fAAAAAAAAAIA%2fNEjU1L_B5i8%2fs1600%2fprocessor3.jpg&ehk=dWbjIePfSeybid3brWk%2bBrqz2BrMo66LDc44wu9AjVE%3d&risl=&pid=ImgRaw&r=0" alt="Product 2">
+          <h3>Processor</h3>
+          <p>តម្លៃ $400</p>
+        </div>
+        <div class="product">
+          <img src="https://i5.walmartimages.com/asr/0c2d6541-eb35-44f7-83dc-b542f9127e53.2e83ae80e0b03e01c426fd98b9453050.jpeg" alt="Product 3">
+          <h3>Computer Last Version</h3>
+          <p>តម្លៃ $1599</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>ទំនាក់ទំនង</h2>
+      <p>អ៊ីម៉ែល: info@sethlove71055@gmail.com</p>
+      <p>ទូរស័ព្ទ: +855 96 31 24 249</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 ElectroShop. រក្សាសិទ្ធិគ្រប់យ៉ាង។</p>
+    </div>
+  </footer>
+</body>
+</html>

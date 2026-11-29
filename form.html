@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f6fb">
+  <title>ចូលគណនី | SmartShop</title>
+  <link rel="stylesheet" href="styel.css">
+  <script src="auth.js" defer></script>
+</head>
+<body class="auth-page">
+  <main class="auth-shell">
+    <section class="auth-panel" aria-labelledby="login-title">
+      <a class="auth-brand" href="មេ.html" aria-label="SmartShop - ទំព័រដើម">
+        <span class="auth-brand-mark" aria-hidden="true">S</span>
+        <span>SmartShop</span>
+      </a>
+
+      <div class="auth-content">
+        <p class="auth-eyebrow" id="auth-eyebrow">សូមស្វាគមន៍មកវិញ</p>
+        <h1 id="login-title">ចូលគណនីរបស់អ្នក</h1>
+        <p class="auth-intro" id="auth-intro">បញ្ចូលព័ត៌មានរបស់អ្នក ដើម្បីបន្តការទិញទំនិញ។</p>
+
+        <form id="auth-form">
+          <div class="auth-field">
+            <label for="username">ឈ្មោះអ្នកប្រើប្រាស់</label>
+            <input id="username" name="username" type="text" minlength="3" maxlength="40" autocomplete="username" placeholder="បញ្ចូលឈ្មោះរបស់អ្នក" required>
+          </div>
+
+          <div class="auth-field">
+            <label for="password">ពាក្យសម្ងាត់</label>
+            <input id="password" name="password" type="password" autocomplete="current-password" placeholder="បញ្ចូលពាក្យសម្ងាត់" required>
+          </div>
+
+          <div class="auth-field" id="confirm-field" hidden>
+            <label for="confirm-password">បញ្ជាក់ពាក្យសម្ងាត់</label>
+            <input id="confirm-password" name="confirm-password" type="password" autocomplete="new-password" placeholder="បញ្ចូលពាក្យសម្ងាត់ម្ដងទៀត">
+          </div>
+
+          <button class="auth-submit" id="auth-submit" type="submit"><span id="auth-submit-label">ចូលគណនី</span><span aria-hidden="true">→</span></button>
+        </form>
+
+        <p class="auth-status" id="auth-status" role="status" aria-live="polite"></p>
+        <a class="auth-home" id="auth-home" href="មេ.html" hidden>បន្តទៅទំព័រដើម →</a>
+        <p class="auth-signup"><span id="auth-switch-prompt">មិនទាន់មានគណនី?</span> <a id="auth-switch" href="#register">ចុះឈ្មោះឥឡូវនេះ</a></p>
+        <a class="auth-back" href="មេ.html">← ត្រឡប់ទៅទំព័រដើម</a>
+        <p class="auth-demo-note">គំរូសាកល្បងក្នុង browser ប៉ុណ្ណោះ។ សូមកុំប្រើពាក្យសម្ងាត់ពិត។</p>
+      </div>
+    </section>
+
+    <aside class="auth-visual" aria-label="ព័ត៌មានអំពី SmartShop">
+      <div class="auth-orb auth-orb-one" aria-hidden="true"></div>
+      <div class="auth-orb auth-orb-two" aria-hidden="true"></div>
+      <div class="auth-visual-content">
+        <span class="auth-visual-label">SMARTSHOP · របៀបរស់នៅថ្មី</span>
+        <div class="auth-product-icons" aria-hidden="true">
+          <span>⌚</span>
+          <span>👟</span>
+          <span>💻</span>
+        </div>
+        <h2>ទិញអ្វីដែលអ្នកស្រឡាញ់<br>ដោយរីករាយជាងមុន</h2>
+        <p>ស្វែងរកផលិតផលដែលអ្នកចូលចិត្ត និងទទួលបានបទពិសោធន៍ទិញទំនិញងាយស្រួលនៅកន្លែងតែមួយ។</p>
+        <div class="auth-visual-note"><span aria-hidden="true">✦</span> គុណភាពល្អ · សេវាកម្មរហ័ស · ទាន់សម័យ</div>
+      </div>
+    </aside>
+  </main>
+</body>
+</html>

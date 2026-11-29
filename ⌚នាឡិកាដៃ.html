@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* ------------------------------
+       RESET STYLE
+    ------------------------------ */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", "Noto Sans Khmer", sans-serif;
+    }
+
+    body {
+      background: #f4f6f8;
+      color: #333;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* ------------------------------
+       HEADER / NAVBAR
+    ------------------------------ */
+    header {
+      background: linear-gradient(90deg, #ff7a18, #af002d 70%);
+      color: #fff;
+      padding: 15px 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    header h1 {
+      font-size: 1.5em;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    nav ul {
+      display: flex;
+      gap: 30px;
+      list-style: none;
+    }
+
+    nav ul li a {
+      color: #fff;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #ffe082;
+    }
+
+    /* ------------------------------
+       HERO SECTION
+    ------------------------------ */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1542291026-7eec264c27ff') center/cover;
+      height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.45);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 600px;
+    }
+
+    .hero-content h2 {
+      font-size: 2.5em;
+      margin-bottom: 15px;
+    }
+
+    .hero-content p {
+      font-size: 1.1em;
+      margin-bottom: 25px;
+    }
+
+    .hero-content a {
+      background: #ffe082;
+      color: #222;
+      padding: 12px 25px;
+      border-radius: 25px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .hero-content a:hover {
+      background: #ffca28;
+    }
+
+    /* ------------------------------
+       PRODUCT SECTION
+    ------------------------------ */
+    .section-title {
+    text-align: center;
+    margin: 50px 0 20px;
+    font-size: 1.8em;          /* តាម request */
+    font-weight: 600;           /* medium-bold */
+    font-family: 'Poppins', 'Helvetica Neue', sans-serif;
+
+    /* Subtle gradient text */
+    background: linear-gradient(90deg, #ff7e5f, #feb47b);
+    background-size: 200% 200%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+
+    /* Glow / shadow effect */
+    text-shadow: 
+        0 1px 3px rgba(255, 126, 95, 0.4),
+        0 0 5px rgba(254, 180, 123, 0.3);
+
+    /* Smooth hover effect */
+    transition: transform 0.3s ease, text-shadow 0.3s ease;
+}
+
+.section-title:hover {
+    transform: scale(1.05);
+    text-shadow: 
+        0 2px 6px rgba(255, 126, 95, 0.6),
+        0 0 10px rgba(254, 180, 123, 0.5);
+}
+
+
+
+
+   
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      padding: 0 60px 60px;
+    }
+
+    .product {
+      background: #fff;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: 0.3s;
+      position: relative;
+    }
+
+    .product:hover {
+      transform: translateY(-8px);
+    }
+
+    .product img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+    }
+
+    .product-info {
+      padding: 15px;
+    }
+
+    .product-info h3 {
+      font-size: 1.1em;
+      margin-bottom: 5px;
+    }
+
+    .price {
+      color: #e53935;
+      font-weight: 600;
+    }
+
+    .add-to-cart {
+      display: inline-block;
+      background: #ff7a18;
+      color: #fff;
+      padding: 8px 15px;
+      border-radius: 25px;
+      margin-top: 10px;
+      font-size: 0.9em;
+      transition: 0.3s;
+    }
+
+    .add-to-cart:hover {
+      background: #af002d;
+    }
+
+    /* ------------------------------
+       CATEGORY SECTION
+    ------------------------------ */
+    .categories {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 40px 60px;
+      background: #71cce5;
+    }
+
+    .category {
+      background: #fff;
+      border-radius: 15px;
+      padding: 20px 40px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .category:hover {
+      background: #ffecb3;
+      transform: scale(1.05);
+      color: dodgerblue;
+    }
+
+    /* ------------------------------
+       FOOTER
+    ------------------------------ */
+    footer {
+      background: #222;
+      color: #ddd;
+      text-align: center;
+      padding: 25px 15px;
+      margin-top: 40px;
+      font-size: 0.9em;
+    }
+
+    footer a {
+      color: #ffca28;
+    }
+    /* Animation បន្ថែមសម្រាប់ផលិតផលថ្មីៗ */
+.product {
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.product:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* បន្ថែមស្លាកថ្មីៗលើផលិតផល */
+.product::before {
+  content: "ថ្មី";
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #ff7a18;
+  color: #fff;
+  font-size: 0.8em;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-weight: bold;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+    </style>
+    <title>⌚នាឡិកាដៃ</title>
+    <link rel="stylesheet" href="styel.css">
+</head>
+<body>
+    <!-- PRODUCTS -->
+  <h2 class="section-title">ផលិតផលថ្មីៗ</h2>
+  <h3 class="section-title">⌚នាឡិកាដៃទាន់សម័យ</h3>
+  
+  <div class="products">
+    <div class="product">
+      <img src="https://img.e-zegarki.pl/i/ezegarki/medium/3a/3a7a10bf82c4c772fb113b6983611857/jpg" alt="">
+      <div class="product-info">
+        <h3>TimeMaster</h3>
+        <p class="price">$99</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://edazabd.com/images/products/yzuo1lhlrrwafev/black-silver.webp" alt="">
+      <div class="product-info">
+        <h3>Luxury Stainless</h3>
+        <p class="price">$89</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+    <!-----product-->
+    <div class="product">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.gw0DB8EM6xFSdHhZ24A2ggHaGy?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+      <div class="product-info">
+        <h3>Golden Hour Watch</h3>
+        <p class="price">$99</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://down-th.img.susercontent.com/file/9563c3eb52eb7dbd0e284eb58d4cc0a6" alt="">
+      <div class="product-info">
+        <h3>StarChrono</h3>
+        <p class="price">$59</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.njCJDIdrQ_2q7W2pOpagaQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+      <div class="product-info">
+        <h3>OceanWave</h3>
+        <p class="price">$44</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+
+
+    <div class="product">
+      <img src="https://watchskyline.com/98-home_default/chronograph-steel-blue-colour.jpg" alt="">
+      <div class="product-info">
+        <h3>SkyLine Watch</h3>
+        <p class="price">$35</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://th.bing.com/th/id/R.2b4e1b320b62cb0b3e4c83887980c6b1?rik=wIQiUuppo%2fLsoQ&pid=ImgRaw&r=0" alt="">
+      <div class="product-info">
+        <h3>ShadowTime watch</h3>
+        <p class="price">$415</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+
+
+    <div class="product">
+      <img src="https://images.squarespace-cdn.com/content/v1/5c78138211f784469d4817df/43439d53-79b1-4ba4-9171-219c7b81f286/IMG_1529.JPG?format=2500w" alt="">
+      <div class="product-info">
+        <h3>MoonPhase watch</h3>
+        <p class="price">$155</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.HAasyyVBD5BfqIBq4Nf45gHaHa?w=2000&h=2000&rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+      <div class="product-info">
+        <h3>SunRay watch</h3>
+        <p class="price">$99</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.Da4GBAm74emoZWZRwmtAhwHaPK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+      <div class="product-info">
+        <h3>RoyalTick watch</h3>
+        <p class="price">$35</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://naviforcewatches.co/wp-content/uploads/2025/06/IMG_2006.jpg" alt="">
+      <div class="product-info">
+        <h3>ChronoEdge</h3>
+        <p class="price">$25</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://timeandtidewatches.com/wp-content/uploads/2018/06/Bamford-Mayfair-845x845.jpg" alt="">
+      <div class="product-info">
+        <h3>IronPulse watch</h3>
+        <p class="price">$177</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+    <div class="product">
+      <img src="https://cdn.itshot.com/product/w/a/watches-bust-down-rolex-diamond-watch-for-men-41mm-two-tone-datejust-18k-gold-1725_main.jpg?w=1" alt="">
+      <div class="product-info">
+        <h3>DiamondTime watch</h3>
+        <p class="price">$355</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://monochrome-watches.com/app/uploads/2025/10/Hermes-H08-Chronograph-Naples-Yellow-Monopusher-W403131WW00-3.jpg" alt="">
+      <div class="product-info">
+        <h3>WindWalker watch</h3>
+        <p class="price">$610</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://tse3.mm.bing.net/th/id/OIP.itrPGVnAXB6L9FtiH1gGsQHaL1?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+      <div class="product-info">
+        <h3>AquaSpirit watch</h3>
+        <p class="price">$219</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://www.itsworthmore.com/media/cache/opt-resize/800x800/123619756-apple-watch-series-7.jpeg" alt="">
+      <div class="product-info">
+        <h3>MidnightStar watch</h3>
+        <p class="price">$99</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.kSQdPq2ArpVvnAaoNVU09gHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+      <div class="product-info">
+        <h3>StormWatch</h3>
+        <p class="price">$315</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.-cnNVJkn3nJ1qRyVaW9CMAHaJS?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+      <div class="product-info">
+        <h3>TitanGear watch</h3>
+        <p class="price">$99</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+    <div class="product">
+      <img src="https://th.bing.com/th/id/R.fd00167d4e7388a79a6c25cf64f00c58?rik=%2fJK1TFqeIzd%2bFw&riu=http%3a%2f%2fbezeli.com%2fcdn%2fshop%2fproducts%2f4_3ea324d3-d5f4-4105-988c-aff4afba46d0.jpg%3fv%3d1679266216&ehk=LSjr2HoU5OOmA2Ol98d0UwbISnS7pOjBsmnQGj8DQSk%3d&risl=&pid=ImgRaw&r=0" alt="">
+      <div class="product-info">
+        <h3>InfinityLoop watch</h3>
+        <p class="price">$150</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+    <div class="product">
+      <img src="https://solvoltaics.com/wp-content/uploads/how-to-charge-a-solar-watch.webp" alt="">
+      <div class="product-info">
+        <h3>SolarCore watch</h3>
+        <p class="price">$200</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+    <div class="product">
+      <img src="https://timeandtidewatches.com/wp-content/uploads/2024/03/MIDO-Multifort-M-Freeze-Watch-1.jpg" alt="">
+      <div class="product-info">
+        <h3>FrostEdge watch</h3>
+        <p class="price">$391</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+    <div class="product">
+      <img src="https://d2cdo4blch85n8.cloudfront.net/wp-content/uploads/2017/03/Swiss-Made-Rebel-Automatic-Watch-by-LIV-Watches-Featured-image.jpg" alt="">
+      <div class="product-info">
+        <h3>EmberTime watch</h3>
+        <p class="price">$71</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+    <div class="product">
+      <img src="https://m.media-amazon.com/images/I/61uH6uwwyIL._AC_SL1000_.jpg" alt="">
+      <div class="product-info">
+        <h3>ZenithLine watch</h3>
+        <p class="price">$59</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+    <div class="product">
+      <img src="https://www.jetset.my/wp-content/uploads/2023/08/batch_Horizon-Watches-Pilgrim-Green-Ocean-07.jpg" alt="">
+      <div class="product-info">
+        <h3>HorizonTime watch</h3>
+        <p class="price">$99</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+    <div class="product">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.yoFi4tyxcQNzV4GK09vTIwHaLZ?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+      <div class="product-info">
+        <h3>QuantumWatch watch</h3>
+        <p class="price">$199</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://watchswiss.com/wp-content/uploads/2020/11/11-1.jpg" alt="">
+      <div class="product-info">
+        <h3>Velocity watch</h3>
+        <p class="price">$255</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://th.bing.com/th/id/R.069e64c1933c1ebc620971f141dba13e?rik=hLMjAvevMoefzQ&riu=http%3a%2f%2fwww.bicycle-touring-guide.com%2fwp-content%2fuploads%2f2015%2f02%2fPulseON.jpg&ehk=3%2f5jIUqAOEmkdfFQpWnao%2b3SaVKgvfQB3ZE5%2fqfxZ%2bE%3d&risl=&pid=ImgRaw&r=0" alt="">
+      <div class="product-info">
+        <h3>PulseOne watch</h3>
+        <p class="price">$77</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://th.bing.com/th/id/R.f4adc1f5bf7bff9bed92c0089182e3f5?rik=tuTzqf%2bALgfQjQ&riu=http%3a%2f%2fcdn.freewebstore.com%2forigin%2f44494%2f1461696620697_ziiiro-gravity-watch-grey-purple-front.jpg&ehk=xeIwcRpu3B9iM9Al1vZgBDZiUGtZVBFWzUrAu6AKyo0%3d&risl=&pid=ImgRaw&r=0" alt="">
+      <div class="product-info">
+        <h3>GravityTime watch</h3>
+        <p class="price">$799</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://i.ebayimg.com/images/g/AikAAeSwfAtoWGVk/s-l500.jpg" alt="">
+      <div class="product-info">
+        <h3>ChronoBlade watch</h3>
+        <p class="price">$499</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.wwKD2bKuZ1mUsDeq_K3lDwHaIx?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+      <div class="product-info">
+        <h3>NightWave watch</h3>
+        <p class="price">$199</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+    <div class="product">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.Xp4tQiytqu23v4btTMIHkQHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+      <div class="product-info">
+        <h3>Eclipse watch</h3>
+        <p class="price">$179</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://th.bing.com/th/id/R.7945150702c1973a6404b1750808fade?rik=gIBK1Doui10vRA&riu=http%3a%2f%2fmicrobrand.store%2fcdn%2fshop%2ffiles%2fcover-1024-swiss_7fa49454-9781-4085-8a4f-327a062fd481_1200x1200.jpg%3fv%3d1689823292&ehk=G41Hdf76RpXSIwOrADe37WAFnHA%2bPaaKAKwo4k5n6No%3d&risl=&pid=ImgRaw&r=0" alt="">
+      <div class="product-info">
+        <h3>AeroLite watch</h3>
+        <p class="price">$99</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://tse3.mm.bing.net/th/id/OIP._cu_6Scm1lyTZidx5JuWfgHaM0?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+      <div class="product-info">
+        <h3>IceCore watch</h3>
+        <p class="price">$99</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://www.shadestation.co.uk/media/thumbs/1500x1500/media/product_images/Police-Watches-13836-JSB-61fw1500fh1500.jpg" alt="">
+      <div class="product-info">
+        <h3>FireStone watch</h3>
+        <p class="price">$155</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+    <div class="product">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.1MgVxGV5Lr2aHhCSkLcHuQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+      <div class="product-info">
+        <h3>SkyPulse watch</h3>
+        <p class="price">$319</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.Ud3aPhOwZUgaCdE30GRbJgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+      <div class="product-info">
+        <h3>UrbanEdge watch</h3>
+        <p class="price">$319</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+    <div class="product">
+      <img src="https://www.joyeriapato.com/24395-thickbox_default/time-force-tf5029mar-03m-saratoga-watch-man-carre-tonneau.jpg" alt="">
+      <div class="product-info">
+        <h3>TimeForge watch</h3>
+        <p class="price">$499</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+    <div class="product">
+      <img src="https://ae01.alicdn.com/kf/Sf51ee7677e6241cab52074c1d999c52eM/MELANDA-2022-New-Bluetooth-Call-Smart-Watch-Men-Sports-Fitness-Tracker-Custom-Dial-IP68-Waterproof-Smartwatch.jpeg_640x640.jpeg" alt="">
+      <div class="product-info">
+        <h3>ShadowGear watch</h3>
+        <p class="price">$319</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://images-na.ssl-images-amazon.com/images/I/91RS2eLvkwL._UL1500_.jpg" alt="">
+      <div class="product-info">
+        <h3>SolarTrack watch</h3>
+        <p class="price">$35</p>
+        <a href="#" class="add-to-cart">បន្ថែមក្នុងនេះ</a>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+
+
+</body>
+</html>
